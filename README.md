@@ -10,8 +10,6 @@
 <a href="https://www.linkedin.com/in/guillermo-morfin-guerrero"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:morfin8032@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <img alt="Location" src="https://img.shields.io/badge/Berlin-Germany-000000?style=for-the-badge&logo=googlemaps&logoColor=white"/>
-<img alt="Profile Views" src="https://komarev.com/ghpvc/?username=GuillermoMorfin&color=36BCF7&style=for-the-badge&label=Profile+Views"/>
-
 </div>
 
 ---
