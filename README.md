@@ -163,20 +163,6 @@ A sanitized demo of what I built as an AI Consultant: an MCP agent that answers 
 
 ---
 
-## 📈 GitHub Analytics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=GuillermoMorfin&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=36BCF7&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=GuillermoMorfin&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7" />
-
-<img src="https://streak-stats.demolab.com?user=GuillermoMorfin&theme=tokyonight&hide_border=true&background=0D1117&ring=36BCF7&fire=36BCF7&currStreakLabel=36BCF7" />
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=GuillermoMorfin&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=36BCF7&line=36BCF7&point=ffffff&area=true" />
-
-</div>
-
----
 
 ## 🤝 Let's Connect
 
