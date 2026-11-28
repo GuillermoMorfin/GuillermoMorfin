@@ -21,7 +21,7 @@ I'm an **Analytics & AI Master's student at ESMT Berlin** with 2+ years of exper
 I like taking messy operational data, making it clean and reliable, and turning it into insights people actually use. I'm looking to bring that mix of business know-how and AI skills to teams that want to make better decisions with their data.
 
 - 🎓 **Now:** MAAI @ ESMT Berlin (Machine Learning, Causal Inference, Data Management)
-- 🔭 **Building:** a portfolio of course projects and side projects, starting with a German-learning app
+- 🔭 **Building:** data & AI side projects: a Strava training dashboard and a German-learning app
 - 🌱 **Learning:** German (A2 and climbing 🇩🇪)
 - 🏃 **Off the keyboard:** ultra marathons, books, podcasts and board games
 
@@ -105,33 +105,46 @@ timeline
 
 ## 🚀 Featured Projects
 
-> 🚧 Projects coming soon as I work through the MAAI program.
+### 🏃 [Strava Training Dashboard](https://github.com/GuillermoMorfin/strava-dashboard) · [▶ Live demo](https://guillermomorfin-strava-dashboard.streamlit.app)
 
-<!-- Uncomment each card once its repo is live
+Pulls my running data from the Strava API into a local DuckDB database and turns it into training insights: heart-rate zones, 80/20
+intensity balance, aerobic efficiency, year-over-year pace, and a training-load check that explains in plain words why I'm in the green,
+yellow or red. About 110 automated tests and CI; the live demo runs on synthetic data, so my own health data never leaves my laptop.
+
+`Python` `Strava API (OAuth 2.0)` `DuckDB` `pandas` `Streamlit` `pytest` `GitHub Actions`
+
+<a href="https://github.com/GuillermoMorfin/strava-dashboard"><img src="https://raw.githubusercontent.com/GuillermoMorfin/strava-dashboard/main/docs/overview.png" width="720" alt="Strava Training Dashboard"></a>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🇩🇪 German Learning App
-An app I'm building to practise German on my way from A2 upward. What it does, how it works, and what I learned building it.
+### 🇩🇪 [Deutsch-Trainer](https://github.com/GuillermoMorfin/deutsch-trainer)
+The app I use to learn German. It writes reading texts with Claude at ~98% words I already know, schedules vocabulary with spaced
+repetition (FSRS), drills the grammar of each lesson and gives short feedback on my writing.
 
-`Python` `AI` `Language Learning`
+`Python` `FastAPI` `Claude API` `spaCy` `FSRS` `SQLite`
 
-[**→ View repo**](https://github.com/GuillermoMorfin/REPO)
+[**→ View repo**](https://github.com/GuillermoMorfin/deutsch-trainer)
 
 </td>
 <td width="50%" valign="top">
 
-### 📈 Do Stocks Beat Inflation?
-ESMT group project (Data Wrangling with Python): did share prices beat inflation across countries from 2014 to 2024? Add the data sources, method and headline finding.
+### 📈 [Do Share Prices Beat Inflation?](https://github.com/GuillermoMorfin/esmt-data-wrangling-project)
+ESMT group project (Data Wrangling with Python): OECD share price indices, World Bank inflation (API) and Wikipedia's ISO country
+codes, downloaded, cleaned, joined and validated in code. Share prices beat inflation in **39 of 47 countries** from 2014 to 2024.
 
-`Python` `Pandas` `Data Wrangling`
+`Python` `pandas` `REST APIs` `Data Validation`
 
-[**→ View repo**](https://github.com/GuillermoMorfin/REPO)
+[**→ View repo**](https://github.com/GuillermoMorfin/esmt-data-wrangling-project)
 
 </td>
 </tr>
+</table>
+
+<!-- Uncomment each card once its repo is live
+
+<table>
 <tr>
 <td width="50%" valign="top">
 
