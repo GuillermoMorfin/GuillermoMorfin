@@ -108,8 +108,7 @@ timeline
 ### 🏃 [Strava Training Dashboard](https://github.com/GuillermoMorfin/strava-dashboard) · [▶ Live demo](https://guillermomorfin-strava-dashboard.streamlit.app)
 
 Pulls my running data from the Strava API into a local DuckDB database and turns it into training insights: heart-rate zones, 80/20
-intensity balance, aerobic efficiency, year-over-year pace, and a training-load check that explains in plain words why I'm in the green,
-yellow or red. About 110 automated tests and CI; the live demo runs on synthetic data, so my own health data never leaves my laptop.
+intensity balance, aerobic efficiency, year-over-year pace, and a training-load check that explains in plain words if I'm overtraining or undertraining. About 110 automated tests and CI; the live demo runs on synthetic data.
 
 `Python` `Strava API (OAuth 2.0)` `DuckDB` `pandas` `Streamlit` `pytest` `GitHub Actions`
 
