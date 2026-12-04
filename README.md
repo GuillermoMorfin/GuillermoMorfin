@@ -81,7 +81,6 @@ timeline
 <img alt="Oracle NetSuite" src="https://img.shields.io/badge/Oracle%20NetSuite-C74634?style=for-the-badge&logo=oracle&logoColor=white"/>
 <img alt="NSAW" src="https://img.shields.io/badge/NetSuite%20Analytics%20Warehouse-C74634?style=for-the-badge&logo=oracle&logoColor=white"/>
 <img alt="Oracle Analytics Cloud" src="https://img.shields.io/badge/Oracle%20Analytics%20Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
-<img alt="Salesforce" src="https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white"/>
 <img alt="Tableau" src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logoColor=white"/>
 <img alt="Excel" src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logoColor=white"/>
 
