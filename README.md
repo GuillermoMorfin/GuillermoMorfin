@@ -114,32 +114,18 @@ intensity balance, aerobic efficiency, year-over-year pace, and a training-load 
 
 <a href="https://github.com/GuillermoMorfin/strava-dashboard"><img src="https://raw.githubusercontent.com/GuillermoMorfin/strava-dashboard/main/docs/overview.png" width="720" alt="Strava Training Dashboard"></a>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<br/>
 
 ### 🇩🇪 [Deutsch-Trainer](https://github.com/GuillermoMorfin/deutsch-trainer)
-The app I use to learn German. It writes reading texts with Claude at ~98% words I already know, schedules vocabulary with spaced
-repetition (FSRS), drills the grammar of each lesson and gives short feedback on my writing.
 
-`Python` `FastAPI` `Claude API` `spaCy` `FSRS` `SQLite`
+The AI-powered app I built and use every day to learn German. Claude writes a new reading text for me daily with ~98% words I
+already know, and an NLP checker (spaCy) rejects any text that uses grammar I haven't learned yet. Vocabulary is scheduled with
+spaced repetition (FSRS), each lesson's grammar gets its own drills, and my writing gets short, focused corrections. About 170
+automated tests.
 
-[**→ View repo**](https://github.com/GuillermoMorfin/deutsch-trainer)
+`Python` `FastAPI` `Claude` `spaCy` `FSRS` `SQLite` `JavaScript`
 
-</td>
-<td width="50%" valign="top">
-
-### 📈 [Do Share Prices Beat Inflation?](https://github.com/GuillermoMorfin/esmt-data-wrangling-project)
-ESMT group project (Data Wrangling with Python): OECD share price indices, World Bank inflation (API) and Wikipedia's ISO country
-codes, downloaded, cleaned, joined and validated in code. Share prices beat inflation in **39 of 47 countries** from 2014 to 2024.
-
-`Python` `pandas` `REST APIs` `Data Validation`
-
-[**→ View repo**](https://github.com/GuillermoMorfin/esmt-data-wrangling-project)
-
-</td>
-</tr>
-</table>
+<a href="https://github.com/GuillermoMorfin/deutsch-trainer"><img src="https://raw.githubusercontent.com/GuillermoMorfin/deutsch-trainer/main/overview.png" width="720" alt="Deutsch-Trainer: daily session, reading with tap-to-translate, and progress"></a>
 
 <!-- Uncomment each card once its repo is live
 
